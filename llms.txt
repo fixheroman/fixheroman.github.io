@@ -71,7 +71,7 @@
 - 고리 용접 · 사슬 연결 — 스텐 일자 볼라드 2개 + 고리 용접·사슬 연결: 상가 골목 입구에 스텐 일자 볼라드 2개를 세우고 상단 고리에 사슬(체인)을 걸어 외부 차량 무단 진입을 막았습니다. https://fixheroman.github.io/items/bollard.html#cases (시공 후 사진 https://fixheroman.github.io/assets/cases/bollard-chain-after.jpg)
 - 반사경 교체 — 파손된 반사경 → 새 반사경 교체: 차량 접촉으로 금이 간 지하주차장 반사경을 철거하고, 같은 자리에 새 반사경을 설치하며 꺾임 구간 사각지대 사고 방지를 위해 각도를 다시 잡았습니다. https://fixheroman.github.io/items/mirror.html#cases (시공 후 사진 https://fixheroman.github.io/assets/cases/mirror-after.jpg)
 - 랙보호대 설치 — 파렛트랙 기둥 앞 스틸 랙보호대 앙카 시공: 지게차 통행로와 맞붙은 파렛트랙 기둥 앞에 랙보호대를 세워 바닥에 앙카로 고정했습니다. https://fixheroman.github.io/items/rack-guard.html#cases (시공 후 사진 https://fixheroman.github.io/assets/cases/rack-guard-after.jpg)
-- 코너보호대 교체 — 찢어지고 들뜬 코너보호대 → 새 코너보호대 교체: 차량 접촉으로 모서리가 찢어진 기둥 코너보호대를 떼어내고, 바탕을 정리한 뒤 새 코너보호대로 교체했습니다. https://fixheroman.github.io/items/corner-guard.html#cases (시공 후 사진 https://fixheroman.github.io/assets/cases/corner-guard-after.jpg)
+- 기둥 몰탈 보수 후 코너보호대 교체 — 후진 충돌로 파손된 기둥 → 고강도 몰탈 보수·동일 색상 도색 후 새 코너보호대 교체: 아파트 지하주차장에서 후진 중 기둥에 충돌해 기둥과 코너보호대가 함께 파손된 현장입니다. 파손된 코너보호대를 철거하고 고강도 몰탈로 기둥을 보수한 뒤, 페인트를 조색해 기존과 동일한 색상으로 도색하고 새 코너보호대를 설치했습니다. https://fixheroman.github.io/items/corner-guard.html#cases (시공 후 사진 https://fixheroman.github.io/assets/cases/corner-guard-after.jpg)
 - 논슬립패드 시공 — 화강석 계단 논슬립(미끄럼방지) 시공: 물기만 있으면 미끄러운 화강석 계단의 디딤판 끝에 논슬립 계단코를 한 단씩 시공했습니다. https://fixheroman.github.io/items/non-slip.html#cases (시공 후 사진 https://fixheroman.github.io/assets/cases/non-slip-after.jpg)
 - 과속방지턱 교체 — 갈라지고 들뜬 과속방지턱 → 고무 과속방지턱 교체: 일부가 떨어져 나간 지하주차장 램프 과속방지턱을 철거하고, 화살표 표시가 있는 새 고무 과속방지턱으로 시공했습니다. https://fixheroman.github.io/items/speed-hump.html#cases (시공 후 사진 https://fixheroman.github.io/assets/cases/speed-hump-after.jpg)
 - 매립이동식 우레탄 일자 볼라드 — 학교 차량 진입로 매립이동식 우레탄 일자 볼라드 2개 + 야간 반사띠: 학교 안쪽 차량 진입로에 매립이동식 우레탄 일자 볼라드 2개를 시공하고, 야간 시인성을 위해 반사띠를 넣었습니다. https://fixheroman.github.io/items/bollard.html#cases (시공 후 사진 https://fixheroman.github.io/assets/cases/bollard-school-after.jpg)
@@ -137,6 +137,7 @@
 - U자형(ㄷ자) 볼라드는 폭 600~1500mm 기본에 별도 현장 방문 없이 기성 규격이나 사진·현장 상황에 맞춘 주문제작이 가능하며, 상단 고리 용접과 야간 반사지(반사띠 1~3줄)는 공장에서 미리 제작해 와서 현장에 시공하고 사슬(체인) 연결만 현장에서 마무리합니다. 사슬(체인)을 걸어 외부 차량의 무단 진입과 불법 주차를 막습니다.
 - 재질은 스텐 SUS304, 스틸 분체도장, 우레탄·탄성(TPU·고무) 세 가지로 안내합니다.
 - 카스토퍼는 국산 3구 친환경(학교·관공서·공공기관 선호), 스틸(화물차·지게차·물류센터·공장·고하중 현장), 일반 고무·합성수지(아파트·빌라·상가 주차장) 세 가지로 안내합니다. 1개 소량 교체부터 가능하며, 기존 파손·들뜸 카스토퍼 철거 후 바닥 앙카로 재고정하고 폐기물을 처리합니다. 세금계산서 발행·카드결제 가능.
+- 코너보호대는 차량 충돌로 기둥 모서리까지 파손됐을 때 파손 보호대 철거 → 고강도 몰탈로 기둥 보수 → 페인트 조색으로 기존과 동일한 색상 도색 → 새 코너보호대 설치 순으로 진행합니다.
 - 시공 전·후 실사 사진은 홈(index.html#cases)과 각 품목 페이지(#cases)에 있으며, 번호판·얼굴·상호 등 개인정보는 모자이크 처리했습니다.
 - 견적은 현장 조건(바닥 재질, 매립 깊이, 수량, 이동 거리)에 따라 달라지므로 확정 금액은 사진 상담 후 안내됩니다.
 - 이 사이트의 금액·일정 표현은 시안 단계이며, 최종 내용은 사업자 확인 후 게시됩니다.
